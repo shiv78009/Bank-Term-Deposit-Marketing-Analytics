@@ -1,0 +1,13 @@
+job,job_group
+admin.,Professional / Office
+blue-collar,Services / Manual
+entrepreneur,Business Owner / Self-employed
+housemaid,Services / Manual
+management,Professional / Office
+retired,Not in workforce
+self-employed,Business Owner / Self-employed
+services,Services / Manual
+student,Not in workforce
+technician,Professional / Office
+unemployed,Not in workforce
+unknown,Unknown
